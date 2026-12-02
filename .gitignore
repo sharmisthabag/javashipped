@@ -1,0 +1,10 @@
+node_modules/
+dist/
+# Real environment files hold secrets - never commit them.
+.env
+.env.local
+.env.*.local
+# These two are safe to commit (no secrets):
+!.env.example
+!.env.development
+client/.env.development

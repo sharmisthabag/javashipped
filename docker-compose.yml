@@ -1,0 +1,15 @@
+# Runs MongoDB inside Docker. Start with:  docker compose up -d
+# Fixed project name, so the data volume (javashipped_mongo-data) stays the same
+# no matter which folder this file is in.
+name: javashipped
+services:
+  mongo:
+    image: mongo:7
+    container_name: javashipped-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+      - ./database:/database
+volumes:
+  mongo-data:
